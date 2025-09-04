@@ -1,0 +1,463 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore India - Discover India's Incredible Diversity</title>
+    <meta name="description" content="Explore India's diverse culture, heritage sites, cuisine, festivals, and hidden gems. Plan your perfect journey through the incredible subcontinent.">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <h2>Discovering India...</h2>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-brand">
+                <h1>🇮🇳 Explore India</h1>
+            </div>
+            <div class="nav-menu" id="nav-menu">
+                <a href="#home" class="nav-link">Home</a>
+                <a href="#categories" class="nav-link">Categories</a>
+                <a href="#states" class="nav-link">States</a>
+                <a href="#hidden-gems" class="nav-link">Hidden Gems</a>
+                <a href="#gallery" class="nav-link">Gallery</a>
+                <a href="#festivals" class="nav-link">Festivals</a>
+            </div>
+            <div class="nav-toggle" id="nav-toggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-carousel" id="hero-carousel">
+            <div class="hero-slide active" data-bg="https://pplx-res.cloudinary.com/image/upload/v1756907345/pplx_project_search_images/97b2d100d36238ef63df547fd094ee7bbb860a97.png">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Taj Mahal, Agra</h1>
+                        <p class="hero-description">An eternal symbol of love, the Taj Mahal stands majestically by the Yamuna River</p>
+                        <div class="hero-location">📍 Uttar Pradesh</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" data-bg="https://pplx-res.cloudinary.com/image/upload/v1754725163/pplx_project_search_images/5635cf2e3ee7d24949f26a2fc9ce4963fa029675.png">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Kerala Backwaters</h1>
+                        <p class="hero-description">Serene houseboats gliding through palm-fringed waterways in God's Own Country</p>
+                        <div class="hero-location">📍 Kerala</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" data-bg="https://pplx-res.cloudinary.com/image/upload/v1754899282/pplx_project_search_images/6a33bb9066441675e58684eee9d743342af8cac0.png">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Hawa Mahal, Jaipur</h1>
+                        <p class="hero-description">The Palace of Winds showcases the architectural grandeur of the Pink City</p>
+                        <div class="hero-location">📍 Rajasthan</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" data-bg="https://pplx-res.cloudinary.com/image/upload/v1754740778/pplx_project_search_images/ae2bb0fc879690439c6d45570e1cee62ad7d265c.png">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Goa Beach Sunset</h1>
+                        <p class="hero-description">Golden sunsets and swaying palms create paradise on India's western coast</p>
+                        <div class="hero-location">📍 Goa</div>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-slide" data-bg="https://pplx-res.cloudinary.com/image/upload/v1754852407/pplx_project_search_images/9818959178b333b10cfe068b28a67a8acef92675.png">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Holi Festival</h1>
+                        <p class="hero-description">The vibrant Festival of Colors celebrates joy and unity across India</p>
+                        <div class="hero-location">📍 Pan India</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-nav">
+            <button class="hero-nav-btn prev" id="hero-prev">‹</button>
+            <button class="hero-nav-btn next" id="hero-next">›</button>
+        </div>
+        
+        <div class="hero-dots" id="hero-dots">
+            <span class="dot active" data-slide="0"></span>
+            <span class="dot" data-slide="1"></span>
+            <span class="dot" data-slide="2"></span>
+            <span class="dot" data-slide="3"></span>
+            <span class="dot" data-slide="4"></span>
+        </div>
+        
+        <div class="hero-cta">
+            <button class="btn btn--primary hero-cta-btn">Discover India</button>
+        </div>
+    </section>
+
+    <!-- Categories Section -->
+    <section id="categories" class="categories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore by Category</h2>
+                <p>Discover India through different travel experiences</p>
+            </div>
+            <div class="categories-grid">
+                <div class="category-card" data-category="Heritage">
+                    <div class="category-icon">🏛️</div>
+                    <h3>Heritage</h3>
+                    <p>Explore ancient monuments, palaces, and historical sites</p>
+                </div>
+                <div class="category-card" data-category="Adventure">
+                    <div class="category-icon">🏔️</div>
+                    <h3>Adventure</h3>
+                    <p>Trekking, rafting, and thrilling outdoor activities</p>
+                </div>
+                <div class="category-card" data-category="Wildlife">
+                    <div class="category-icon">🐅</div>
+                    <h3>Wildlife</h3>
+                    <p>National parks, tiger reserves, and bird sanctuaries</p>
+                </div>
+                <div class="category-card" data-category="Spiritual">
+                    <div class="category-icon">🕉️</div>
+                    <h3>Spiritual</h3>
+                    <p>Temples, monasteries, and pilgrimage destinations</p>
+                </div>
+                <div class="category-card" data-category="Beach">
+                    <div class="category-icon">🏖️</div>
+                    <h3>Beach</h3>
+                    <p>Coastal destinations with pristine beaches</p>
+                </div>
+                <div class="category-card" data-category="Hill Station">
+                    <div class="category-icon">⛰️</div>
+                    <h3>Hill Station</h3>
+                    <p>Mountain retreats with cool climate and scenic beauty</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- States Exploration Section -->
+    <section id="states" class="states">
+        <div class="container">
+            <div class="section-header">
+                <h2>Explore Indian States</h2>
+                <p>Discover the unique culture, attractions, and flavors of each state</p>
+            </div>
+            
+            <div class="states-controls">
+                <div class="search-bar">
+                    <input type="text" id="state-search" placeholder="Search states or attractions..." class="form-control">
+                </div>
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-region="all">All Regions</button>
+                    <button class="filter-btn" data-region="Northern India">North</button>
+                    <button class="filter-btn" data-region="Southern India">South</button>
+                    <button class="filter-btn" data-region="Western India">West</button>
+                </div>
+            </div>
+            
+            <div class="states-grid" id="states-grid">
+                <!-- States will be populated by JavaScript -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Hidden Gems Section -->
+    <section id="hidden-gems" class="hidden-gems">
+        <div class="container">
+            <div class="section-header">
+                <h2>Hidden Gems of India</h2>
+                <p>Discover lesser-known places that offer authentic experiences</p>
+            </div>
+            <div class="gems-grid">
+                <div class="gem-card">
+                    <div class="gem-image" style="background: var(--color-bg-1);">
+                        <div class="gem-icon">🏔️</div>
+                    </div>
+                    <div class="gem-content">
+                        <h3>Ziro Valley, Arunachal Pradesh</h3>
+                        <p>UNESCO World Heritage site with Apatani tribe culture and music festival</p>
+                        <div class="gem-meta">
+                            <span class="gem-category">Cultural Heritage</span>
+                            <span class="gem-time">Sep-Nov, Mar-May</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gem-card">
+                    <div class="gem-image" style="background: var(--color-bg-2);">
+                        <div class="gem-icon">🏰</div>
+                    </div>
+                    <div class="gem-content">
+                        <h3>Orchha, Madhya Pradesh</h3>
+                        <p>Medieval town with 16th-century palaces frozen in time</p>
+                        <div class="gem-meta">
+                            <span class="gem-category">Heritage</span>
+                            <span class="gem-time">Oct-Mar</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gem-card">
+                    <div class="gem-image" style="background: var(--color-bg-3);">
+                        <div class="gem-icon">🌲</div>
+                    </div>
+                    <div class="gem-content">
+                        <h3>Tirthan Valley, Himachal Pradesh</h3>
+                        <p>Gateway to Great Himalayan National Park with pristine nature</p>
+                        <div class="gem-meta">
+                            <span class="gem-category">Nature</span>
+                            <span class="gem-time">Mar-Jun, Oct-Nov</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gem-card">
+                    <div class="gem-image" style="background: var(--color-bg-4);">
+                        <div class="gem-icon">🌿</div>
+                    </div>
+                    <div class="gem-content">
+                        <h3>Mawlynnong, Meghalaya</h3>
+                        <p>Asia's cleanest village with living root bridges</p>
+                        <div class="gem-meta">
+                            <span class="gem-category">Eco-tourism</span>
+                            <span class="gem-time">Sep-May</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gem-card">
+                    <div class="gem-image" style="background: var(--color-bg-5);">
+                        <div class="gem-icon">🏺</div>
+                    </div>
+                    <div class="gem-content">
+                        <h3>Dholavira, Gujarat</h3>
+                        <p>Ancient Indus Valley Civilization site in the Rann of Kutch</p>
+                        <div class="gem-meta">
+                            <span class="gem-category">Archaeological</span>
+                            <span class="gem-time">Nov-Feb</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gem-card">
+                    <div class="gem-image" style="background: var(--color-bg-6);">
+                        <div class="gem-icon">🧵</div>
+                    </div>
+                    <div class="gem-content">
+                        <h3>Chanderi, Madhya Pradesh</h3>
+                        <p>Historic town famous for handloom silk and medieval architecture</p>
+                        <div class="gem-meta">
+                            <span class="gem-category">Heritage Crafts</span>
+                            <span class="gem-time">Oct-Mar</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery">
+        <div class="container">
+            <div class="section-header">
+                <h2>Visual Journey</h2>
+                <p>Stunning images from across India</p>
+            </div>
+            
+            <div class="gallery-filters">
+                <button class="gallery-filter active" data-filter="all">All</button>
+                <button class="gallery-filter" data-filter="heritage">Heritage</button>
+                <button class="gallery-filter" data-filter="nature">Nature</button>
+                <button class="gallery-filter" data-filter="culture">Culture</button>
+                <button class="gallery-filter" data-filter="beach">Beach</button>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item" data-category="heritage">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1756907345/pplx_project_search_images/97b2d100d36238ef63df547fd094ee7bbb860a97.png" alt="Taj Mahal sunrise" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Taj Mahal</h4>
+                        <p>Agra, Uttar Pradesh</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="heritage">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754899282/pplx_project_search_images/6a33bb9066441675e58684eee9d743342af8cac0.png" alt="Hawa Mahal" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Hawa Mahal</h4>
+                        <p>Jaipur, Rajasthan</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="nature">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754725163/pplx_project_search_images/5635cf2e3ee7d24949f26a2fc9ce4963fa029675.png" alt="Kerala Backwaters" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Kerala Backwaters</h4>
+                        <p>Kerala</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="beach">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754740778/pplx_project_search_images/ae2bb0fc879690439c6d45570e1cee62ad7d265c.png" alt="Goa Beach Sunset" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Goa Beach</h4>
+                        <p>Goa</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="culture">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1754852407/pplx_project_search_images/9818959178b333b10cfe068b28a67a8acef92675.png" alt="Holi Festival" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>Holi Festival</h4>
+                        <p>Festival of Colors</p>
+                    </div>
+                </div>
+                <div class="gallery-item" data-category="beach">
+                    <img src="https://pplx-res.cloudinary.com/image/upload/v1755085261/pplx_project_search_images/8d023b7e83cbf7edd166ebf4251282daa89609ec.png" alt="South Goa Beach" loading="lazy">
+                    <div class="gallery-overlay">
+                        <h4>South Goa</h4>
+                        <p>Pristine Beaches</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Festivals Section -->
+    <section id="festivals" class="festivals">
+        <div class="container">
+            <div class="section-header">
+                <h2>Festivals of India</h2>
+                <p>Experience the vibrant celebrations across the country</p>
+            </div>
+            <div class="festivals-grid">
+                <div class="festival-card">
+                    <div class="festival-icon">🎨</div>
+                    <h3>Holi</h3>
+                    <p>Festival of Colors celebrating the victory of good over evil</p>
+                    <span class="festival-time">March</span>
+                </div>
+                <div class="festival-card">
+                    <div class="festival-icon">🪔</div>
+                    <h3>Diwali</h3>
+                    <p>Festival of Lights marking the return of Lord Rama</p>
+                    <span class="festival-time">October/November</span>
+                </div>
+                <div class="festival-card">
+                    <div class="festival-icon">🌾</div>
+                    <h3>Pongal</h3>
+                    <p>Tamil harvest festival thanking the Sun God</p>
+                    <span class="festival-time">January</span>
+                </div>
+                <div class="festival-card">
+                    <div class="festival-icon">🎭</div>
+                    <h3>Durga Puja</h3>
+                    <p>Bengali festival celebrating Goddess Durga</p>
+                    <span class="festival-time">September/October</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>🇮🇳 Explore India</h3>
+                    <p>Discover the incredible diversity of India - from ancient heritage to vibrant cultures, from pristine beaches to snow-capped mountains.</p>
+                    <div class="social-links">
+                        <a href="#" target="_blank">📘</a>
+                        <a href="#" target="_blank">📷</a>
+                        <a href="#" target="_blank">🐦</a>
+                        <a href="#" target="_blank">📺</a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#categories">Categories</a></li>
+                        <li><a href="#states">States</a></li>
+                        <li><a href="#hidden-gems">Hidden Gems</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Travel Categories</h4>
+                    <ul>
+                        <li>Heritage Sites</li>
+                        <li>Adventure Tourism</li>
+                        <li>Wildlife Sanctuaries</li>
+                        <li>Spiritual Journeys</li>
+                        <li>Beach Destinations</li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Stay Connected</h4>
+                    <p>Subscribe to our newsletter for travel tips and updates</p>
+                    <div class="newsletter">
+                        <input type="email" placeholder="Enter your email" class="form-control">
+                        <button class="btn btn--primary">Subscribe</button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Explore India. All rights reserved. | Made with ❤️ for incredible India</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- State Detail Modal -->
+    <div id="state-modal" class="modal hidden">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-header">
+                <h2 id="modal-state-name"></h2>
+                <p id="modal-state-subtitle"></p>
+            </div>
+            <div class="modal-tabs">
+                <button class="tab-btn active" data-tab="attractions">Attractions</button>
+                <button class="tab-btn" data-tab="culture">Culture</button>
+                <button class="tab-btn" data-tab="food">Food</button>
+                <button class="tab-btn" data-tab="festivals">Festivals</button>
+            </div>
+            <div class="modal-body">
+                <div class="tab-content active" id="attractions-tab">
+                    <div id="attractions-list"></div>
+                </div>
+                <div class="tab-content" id="culture-tab">
+                    <div id="culture-content"></div>
+                </div>
+                <div class="tab-content" id="food-tab">
+                    <div id="food-list"></div>
+                </div>
+                <div class="tab-content" id="festivals-tab">
+                    <div id="festivals-list"></div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="btn btn--primary">Plan Your Trip</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Lightbox -->
+    <div id="lightbox" class="lightbox hidden">
+        <div class="lightbox-content">
+            <button class="lightbox-close">&times;</button>
+            <img id="lightbox-image" src="" alt="">
+            <div class="lightbox-caption">
+                <h4 id="lightbox-title"></h4>
+                <p id="lightbox-description"></p>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
